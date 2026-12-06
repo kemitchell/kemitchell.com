@@ -1,9 +1,17 @@
 <!DOCTYPE html>
 <html lang="en-US">
+<!--
+Nerds:
+
+You can link to any particular fraction with #{x}/{y} or any whole millimeter with #{X}mm.
+The corresponding row will be displayed with a highlighter-yellow background.
+
+The scripts for generating this site are at <https://github.com/kemitchell/inch.kemitchell.com>.
+-->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Volume</title>
+  <title>Fractional Inch</title>
   <link rel="stylesheet" href="inch-styles.css">
 </head>
 <body>
@@ -11,125 +19,1182 @@
     <table>
       <thead>
         <tr>
-          <th>US Ounces</th>
-          <th>Pints</th>
-          <th>Quarts</th>
-          <th>Gallons</th>
-          <th>Milliliters</th>
+          <th>/2</th>
+          <th>/4</th>
+          <th>/8</th>
+          <th>/16</th>
+          <th>/32</th>
+          <th>/64</th>
+          <th>/5</th>
+          <th>/10</th>
+          <th>Decimal</th>
+          <th>Millimeters</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>2</td>
           <td></td>
           <td></td>
           <td></td>
-          <td>59.147059125</td>
+          <td></td>
+          <td></td>
+          <td id='1/64'>1/64</td>
+          <td></td>
+          <td></td>
+          <td>0.015625</td>
+          <td>0.396875</td>
         </tr>
         <tr>
-          <td>3.3814022701843</td>
           <td></td>
           <td></td>
           <td></td>
-          <td>100</td>
+          <td></td>
+          <td id='1/32'>1/32</td>
+          <td id='2/64'>2/64</td>
+          <td></td>
+          <td></td>
+          <td>0.03125</td>
+          <td>0.79375</td>
         </tr>
         <tr>
-          <td>4</td>
           <td></td>
           <td></td>
           <td></td>
-          <td>118.29411825</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.03937007874015748</td>
+          <td id='1mm'>1</td>
         </tr>
         <tr>
-          <td>8</td>
           <td></td>
           <td></td>
           <td></td>
-          <td>236.5882365</td>
+          <td></td>
+          <td></td>
+          <td id='3/64'>3/64</td>
+          <td></td>
+          <td></td>
+          <td>0.046875</td>
+          <td>1.1906249999999998</td>
         </tr>
         <tr>
-          <td>8.45350567546075</td>
           <td></td>
           <td></td>
           <td></td>
-          <td>250</td>
+          <td id='1/16'>1/16</td>
+          <td id='2/32'>2/32</td>
+          <td id='4/64'>4/64</td>
+          <td></td>
+          <td></td>
+          <td>0.0625</td>
+          <td>1.5875</td>
         </tr>
         <tr>
-          <td>16</td>
-          <td>1</td>
           <td></td>
           <td></td>
-          <td>473.176473</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='5/64'>5/64</td>
+          <td></td>
+          <td></td>
+          <td>0.078125</td>
+          <td>1.984375</td>
         </tr>
         <tr>
-          <td>16.9070113509215</td>
           <td></td>
           <td></td>
           <td></td>
-          <td>500</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.07874015748031496</td>
+          <td id='2mm'>2</td>
         </tr>
         <tr>
-          <td>24</td>
           <td></td>
           <td></td>
           <td></td>
-          <td>709.7647095</td>
+          <td></td>
+          <td id='3/32'>3/32</td>
+          <td id='6/64'>6/64</td>
+          <td></td>
+          <td></td>
+          <td>0.09375</td>
+          <td>2.3812499999999996</td>
         </tr>
         <tr>
-          <td>25.360517026382247</td>
           <td></td>
           <td></td>
           <td></td>
-          <td>750</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='1/10'>1/10</td>
+          <td>0.1</td>
+          <td>2.54</td>
         </tr>
         <tr>
-          <td>32</td>
-          <td>2</td>
-          <td>1</td>
           <td></td>
-          <td>946.352946</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='7/64'>7/64</td>
+          <td></td>
+          <td></td>
+          <td>0.109375</td>
+          <td>2.7781249999999997</td>
         </tr>
         <tr>
-          <td>33.814022701843</td>
           <td></td>
           <td></td>
           <td></td>
-          <td>1000</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.11811023622047245</td>
+          <td id='3mm'>3</td>
         </tr>
         <tr>
-          <td>50.721034052764495</td>
           <td></td>
           <td></td>
+          <td id='1/8'>1/8</td>
+          <td id='2/16'>2/16</td>
+          <td id='4/32'>4/32</td>
+          <td id='8/64'>8/64</td>
           <td></td>
-          <td>1500</td>
+          <td></td>
+          <td>0.125</td>
+          <td>3.175</td>
         </tr>
         <tr>
-          <td>67.628045403686</td>
           <td></td>
           <td></td>
           <td></td>
-          <td>2000</td>
+          <td></td>
+          <td></td>
+          <td id='9/64'>9/64</td>
+          <td></td>
+          <td></td>
+          <td>0.140625</td>
+          <td>3.571875</td>
         </tr>
         <tr>
-          <td>101.44206810552899</td>
           <td></td>
           <td></td>
           <td></td>
-          <td>3000</td>
+          <td></td>
+          <td id='5/32'>5/32</td>
+          <td id='10/64'>10/64</td>
+          <td></td>
+          <td></td>
+          <td>0.15625</td>
+          <td>3.96875</td>
         </tr>
         <tr>
-          <td>128</td>
-          <td>8</td>
-          <td>4</td>
-          <td>1</td>
-          <td>3785.411784</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.15748031496062992</td>
+          <td id='4mm'>4</td>
         </tr>
         <tr>
-          <td>135.256090807372</td>
           <td></td>
           <td></td>
           <td></td>
-          <td>4000</td>
+          <td></td>
+          <td></td>
+          <td id='11/64'>11/64</td>
+          <td></td>
+          <td></td>
+          <td>0.171875</td>
+          <td>4.365625</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='3/16'>3/16</td>
+          <td id='6/32'>6/32</td>
+          <td id='12/64'>12/64</td>
+          <td></td>
+          <td></td>
+          <td>0.1875</td>
+          <td>4.762499999999999</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.1968503937007874</td>
+          <td id='5mm'>5</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='1/5'>1/5</td>
+          <td id='2/10'>2/10</td>
+          <td>0.2</td>
+          <td>5.08</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='13/64'>13/64</td>
+          <td></td>
+          <td></td>
+          <td>0.203125</td>
+          <td>5.159375</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='7/32'>7/32</td>
+          <td id='14/64'>14/64</td>
+          <td></td>
+          <td></td>
+          <td>0.21875</td>
+          <td>5.5562499999999995</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='15/64'>15/64</td>
+          <td></td>
+          <td></td>
+          <td>0.234375</td>
+          <td>5.953125</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.2362204724409449</td>
+          <td id='6mm'>6</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td id='1/4'>1/4</td>
+          <td id='2/8'>2/8</td>
+          <td id='4/16'>4/16</td>
+          <td id='8/32'>8/32</td>
+          <td id='16/64'>16/64</td>
+          <td></td>
+          <td></td>
+          <td>0.25</td>
+          <td>6.35</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='17/64'>17/64</td>
+          <td></td>
+          <td></td>
+          <td>0.265625</td>
+          <td>6.746874999999999</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.2755905511811024</td>
+          <td id='7mm'>7</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='9/32'>9/32</td>
+          <td id='18/64'>18/64</td>
+          <td></td>
+          <td></td>
+          <td>0.28125</td>
+          <td>7.14375</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='19/64'>19/64</td>
+          <td></td>
+          <td></td>
+          <td>0.296875</td>
+          <td>7.5406249999999995</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='3/10'>3/10</td>
+          <td>0.3</td>
+          <td>7.619999999999999</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='5/16'>5/16</td>
+          <td id='10/32'>10/32</td>
+          <td id='20/64'>20/64</td>
+          <td></td>
+          <td></td>
+          <td>0.3125</td>
+          <td>7.9375</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.31496062992125984</td>
+          <td id='8mm'>8</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='21/64'>21/64</td>
+          <td></td>
+          <td></td>
+          <td>0.328125</td>
+          <td>8.334375</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='11/32'>11/32</td>
+          <td id='22/64'>22/64</td>
+          <td></td>
+          <td></td>
+          <td>0.34375</td>
+          <td>8.73125</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.35433070866141736</td>
+          <td id='9mm'>9</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='23/64'>23/64</td>
+          <td></td>
+          <td></td>
+          <td>0.359375</td>
+          <td>9.128124999999999</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td id='3/8'>3/8</td>
+          <td id='6/16'>6/16</td>
+          <td id='12/32'>12/32</td>
+          <td id='24/64'>24/64</td>
+          <td></td>
+          <td></td>
+          <td>0.375</td>
+          <td>9.524999999999999</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='25/64'>25/64</td>
+          <td></td>
+          <td></td>
+          <td>0.390625</td>
+          <td>9.921875</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.3937007874015748</td>
+          <td id='10mm'>10</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='2/5'>2/5</td>
+          <td id='4/10'>4/10</td>
+          <td>0.4</td>
+          <td>10.16</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='13/32'>13/32</td>
+          <td id='26/64'>26/64</td>
+          <td></td>
+          <td></td>
+          <td>0.40625</td>
+          <td>10.31875</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='27/64'>27/64</td>
+          <td></td>
+          <td></td>
+          <td>0.421875</td>
+          <td>10.715625</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.4330708661417323</td>
+          <td id='11mm'>11</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='7/16'>7/16</td>
+          <td id='14/32'>14/32</td>
+          <td id='28/64'>28/64</td>
+          <td></td>
+          <td></td>
+          <td>0.4375</td>
+          <td>11.112499999999999</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='29/64'>29/64</td>
+          <td></td>
+          <td></td>
+          <td>0.453125</td>
+          <td>11.509374999999999</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='15/32'>15/32</td>
+          <td id='30/64'>30/64</td>
+          <td></td>
+          <td></td>
+          <td>0.46875</td>
+          <td>11.90625</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.4724409448818898</td>
+          <td id='12mm'>12</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='31/64'>31/64</td>
+          <td></td>
+          <td></td>
+          <td>0.484375</td>
+          <td>12.303125</td>
+        </tr>
+        <tr>
+          <td id='1/2'>1/2</td>
+          <td id='2/4'>2/4</td>
+          <td id='4/8'>4/8</td>
+          <td id='8/16'>8/16</td>
+          <td id='16/32'>16/32</td>
+          <td id='32/64'>32/64</td>
+          <td></td>
+          <td id='5/10'>5/10</td>
+          <td>0.5</td>
+          <td>12.7</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.5118110236220472</td>
+          <td id='13mm'>13</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='33/64'>33/64</td>
+          <td></td>
+          <td></td>
+          <td>0.515625</td>
+          <td>13.096874999999999</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='17/32'>17/32</td>
+          <td id='34/64'>34/64</td>
+          <td></td>
+          <td></td>
+          <td>0.53125</td>
+          <td>13.493749999999999</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='35/64'>35/64</td>
+          <td></td>
+          <td></td>
+          <td>0.546875</td>
+          <td>13.890625</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.5511811023622047</td>
+          <td id='14mm'>14</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='9/16'>9/16</td>
+          <td id='18/32'>18/32</td>
+          <td id='36/64'>36/64</td>
+          <td></td>
+          <td></td>
+          <td>0.5625</td>
+          <td>14.2875</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='37/64'>37/64</td>
+          <td></td>
+          <td></td>
+          <td>0.578125</td>
+          <td>14.684375</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.5905511811023623</td>
+          <td id='15mm'>15</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='19/32'>19/32</td>
+          <td id='38/64'>38/64</td>
+          <td></td>
+          <td></td>
+          <td>0.59375</td>
+          <td>15.081249999999999</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='3/5'>3/5</td>
+          <td id='6/10'>6/10</td>
+          <td>0.6</td>
+          <td>15.239999999999998</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='39/64'>39/64</td>
+          <td></td>
+          <td></td>
+          <td>0.609375</td>
+          <td>15.478124999999999</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td id='5/8'>5/8</td>
+          <td id='10/16'>10/16</td>
+          <td id='20/32'>20/32</td>
+          <td id='40/64'>40/64</td>
+          <td></td>
+          <td></td>
+          <td>0.625</td>
+          <td>15.875</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.6299212598425197</td>
+          <td id='16mm'>16</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='41/64'>41/64</td>
+          <td></td>
+          <td></td>
+          <td>0.640625</td>
+          <td>16.271874999999998</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='21/32'>21/32</td>
+          <td id='42/64'>42/64</td>
+          <td></td>
+          <td></td>
+          <td>0.65625</td>
+          <td>16.66875</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.6692913385826772</td>
+          <td id='17mm'>17</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='43/64'>43/64</td>
+          <td></td>
+          <td></td>
+          <td>0.671875</td>
+          <td>17.065625</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='11/16'>11/16</td>
+          <td id='22/32'>22/32</td>
+          <td id='44/64'>44/64</td>
+          <td></td>
+          <td></td>
+          <td>0.6875</td>
+          <td>17.4625</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='7/10'>7/10</td>
+          <td>0.7</td>
+          <td>17.779999999999998</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='45/64'>45/64</td>
+          <td></td>
+          <td></td>
+          <td>0.703125</td>
+          <td>17.859375</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.7086614173228347</td>
+          <td id='18mm'>18</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='23/32'>23/32</td>
+          <td id='46/64'>46/64</td>
+          <td></td>
+          <td></td>
+          <td>0.71875</td>
+          <td>18.256249999999998</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='47/64'>47/64</td>
+          <td></td>
+          <td></td>
+          <td>0.734375</td>
+          <td>18.653125</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.7480314960629921</td>
+          <td id='19mm'>19</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td id='3/4'>3/4</td>
+          <td id='6/8'>6/8</td>
+          <td id='12/16'>12/16</td>
+          <td id='24/32'>24/32</td>
+          <td id='48/64'>48/64</td>
+          <td></td>
+          <td></td>
+          <td>0.75</td>
+          <td>19.049999999999997</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='49/64'>49/64</td>
+          <td></td>
+          <td></td>
+          <td>0.765625</td>
+          <td>19.446875</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='25/32'>25/32</td>
+          <td id='50/64'>50/64</td>
+          <td></td>
+          <td></td>
+          <td>0.78125</td>
+          <td>19.84375</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.7874015748031497</td>
+          <td id='20mm'>20</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='51/64'>51/64</td>
+          <td></td>
+          <td></td>
+          <td>0.796875</td>
+          <td>20.240624999999998</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='4/5'>4/5</td>
+          <td id='8/10'>8/10</td>
+          <td>0.8</td>
+          <td>20.32</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='13/16'>13/16</td>
+          <td id='26/32'>26/32</td>
+          <td id='52/64'>52/64</td>
+          <td></td>
+          <td></td>
+          <td>0.8125</td>
+          <td>20.6375</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.8267716535433072</td>
+          <td id='21mm'>21</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='53/64'>53/64</td>
+          <td></td>
+          <td></td>
+          <td>0.828125</td>
+          <td>21.034374999999997</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='27/32'>27/32</td>
+          <td id='54/64'>54/64</td>
+          <td></td>
+          <td></td>
+          <td>0.84375</td>
+          <td>21.43125</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='55/64'>55/64</td>
+          <td></td>
+          <td></td>
+          <td>0.859375</td>
+          <td>21.828125</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.8661417322834646</td>
+          <td id='22mm'>22</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td id='7/8'>7/8</td>
+          <td id='14/16'>14/16</td>
+          <td id='28/32'>28/32</td>
+          <td id='56/64'>56/64</td>
+          <td></td>
+          <td></td>
+          <td>0.875</td>
+          <td>22.224999999999998</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='57/64'>57/64</td>
+          <td></td>
+          <td></td>
+          <td>0.890625</td>
+          <td>22.621875</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='9/10'>9/10</td>
+          <td>0.9</td>
+          <td>22.86</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.9055118110236221</td>
+          <td id='23mm'>23</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='29/32'>29/32</td>
+          <td id='58/64'>58/64</td>
+          <td></td>
+          <td></td>
+          <td>0.90625</td>
+          <td>23.018749999999997</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='59/64'>59/64</td>
+          <td></td>
+          <td></td>
+          <td>0.921875</td>
+          <td>23.415625</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='15/16'>15/16</td>
+          <td id='30/32'>30/32</td>
+          <td id='60/64'>60/64</td>
+          <td></td>
+          <td></td>
+          <td>0.9375</td>
+          <td>23.8125</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.9448818897637796</td>
+          <td id='24mm'>24</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='61/64'>61/64</td>
+          <td></td>
+          <td></td>
+          <td>0.953125</td>
+          <td>24.209374999999998</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='31/32'>31/32</td>
+          <td id='62/64'>62/64</td>
+          <td></td>
+          <td></td>
+          <td>0.96875</td>
+          <td>24.60625</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.984251968503937</td>
+          <td id='25mm'>25</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td id='63/64'>63/64</td>
+          <td></td>
+          <td></td>
+          <td>0.984375</td>
+          <td>25.003124999999997</td>
+        </tr>
+        <tr>
+          <td id='2/2'>2/2</td>
+          <td id='4/4'>4/4</td>
+          <td id='8/8'>8/8</td>
+          <td id='16/16'>16/16</td>
+          <td id='32/32'>32/32</td>
+          <td id='64/64'>64/64</td>
+          <td id='5/5'>5/5</td>
+          <td id='10/10'>10/10</td>
+          <td>1.0</td>
+          <td>25.4</td>
         </tr>
       </tbody>
     </table>
